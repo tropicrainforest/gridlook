@@ -1,0 +1,2 @@
+import{C as e}from"./reactivity.esm-bundler-C7nRnKOC.js";var t={INFO:`info`,SUCCESS:`success`,WARNING:`warning`,DANGER:`danger`},n=e([]),r=0;function i(){function e(e,a={}){let o=r++,s=a.duration??3e3,c={id:o,summary:e,type:a.type??t.INFO};return a.detail!==void 0&&(c.detail=a.detail),a.action&&(c.action=a.action),a.compact&&(c.compact=!0),a.icon&&(c.icon=a.icon),n.value.push(c),globalThis.setTimeout(()=>i(o),s),o}function i(e){n.value=n.value.filter(t=>t.id!==e)}return{toasts:n,addToast:e,removeToast:i}}export{i as n,t};
+//# sourceMappingURL=useToast-CjSekroL.js.map
